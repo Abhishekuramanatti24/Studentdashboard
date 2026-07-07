@@ -1,0 +1,2871 @@
+[
+  {
+    "id": "TOP001",
+    "chapterId": "CH001",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": true
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP002",
+    "chapterId": "CH001",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP003",
+    "chapterId": "CH001",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP004",
+    "chapterId": "CH001",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP005",
+    "chapterId": "CH002",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP006",
+    "chapterId": "CH002",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP007",
+    "chapterId": "CH002",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP008",
+    "chapterId": "CH002",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP009",
+    "chapterId": "CH002",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP010",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP011",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP012",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP013",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP014",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP015",
+    "chapterId": "CH003",
+    "subjectId": "SUB001",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP016",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP017",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP018",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP019",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP020",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP021",
+    "chapterId": "CH004",
+    "subjectId": "SUB001",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP022",
+    "chapterId": "CH005",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP023",
+    "chapterId": "CH005",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP024",
+    "chapterId": "CH005",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP025",
+    "chapterId": "CH005",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP026",
+    "chapterId": "CH005",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP027",
+    "chapterId": "CH006",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP028",
+    "chapterId": "CH006",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP029",
+    "chapterId": "CH006",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP030",
+    "chapterId": "CH006",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP031",
+    "chapterId": "CH006",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP032",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP033",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP034",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP035",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP036",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP037",
+    "chapterId": "CH007",
+    "subjectId": "SUB001",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP038",
+    "chapterId": "CH008",
+    "subjectId": "SUB001",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP039",
+    "chapterId": "CH008",
+    "subjectId": "SUB001",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP040",
+    "chapterId": "CH008",
+    "subjectId": "SUB001",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP041",
+    "chapterId": "CH008",
+    "subjectId": "SUB001",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP042",
+    "chapterId": "CH008",
+    "subjectId": "SUB001",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP043",
+    "chapterId": "CH009",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP044",
+    "chapterId": "CH009",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP045",
+    "chapterId": "CH009",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP046",
+    "chapterId": "CH009",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP047",
+    "chapterId": "CH010",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP048",
+    "chapterId": "CH010",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP049",
+    "chapterId": "CH010",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP050",
+    "chapterId": "CH010",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP051",
+    "chapterId": "CH010",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP052",
+    "chapterId": "CH011",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP053",
+    "chapterId": "CH011",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP054",
+    "chapterId": "CH011",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP055",
+    "chapterId": "CH011",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP056",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP057",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP058",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP059",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP060",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP061",
+    "chapterId": "CH012",
+    "subjectId": "SUB002",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP062",
+    "chapterId": "CH013",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP063",
+    "chapterId": "CH013",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP064",
+    "chapterId": "CH013",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP065",
+    "chapterId": "CH013",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP066",
+    "chapterId": "CH013",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP067",
+    "chapterId": "CH014",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP068",
+    "chapterId": "CH014",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP069",
+    "chapterId": "CH014",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP070",
+    "chapterId": "CH014",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP071",
+    "chapterId": "CH014",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP072",
+    "chapterId": "CH015",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP073",
+    "chapterId": "CH015",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP074",
+    "chapterId": "CH015",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP075",
+    "chapterId": "CH015",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP076",
+    "chapterId": "CH015",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP077",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP078",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP079",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP080",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP081",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP082",
+    "chapterId": "CH016",
+    "subjectId": "SUB002",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP083",
+    "chapterId": "CH017",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP084",
+    "chapterId": "CH017",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP085",
+    "chapterId": "CH017",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP086",
+    "chapterId": "CH017",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP087",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP088",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP089",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP090",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP091",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP092",
+    "chapterId": "CH018",
+    "subjectId": "SUB002",
+    "name": "Diagrams and Visual Summary",
+    "studyTime": "20 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A visual recap of the chapter's material so far, using diagrams to reinforce spatial and conceptual relationships.",
+    "objectives": [
+      "Interpret the key diagram(s) for this topic",
+      "Label the major components correctly",
+      "Use the visual summary to review prior topics"
+    ]
+  },
+  {
+    "id": "TOP093",
+    "chapterId": "CH019",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP094",
+    "chapterId": "CH019",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP095",
+    "chapterId": "CH019",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP096",
+    "chapterId": "CH019",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP097",
+    "chapterId": "CH020",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP098",
+    "chapterId": "CH020",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP099",
+    "chapterId": "CH020",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP100",
+    "chapterId": "CH020",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP101",
+    "chapterId": "CH020",
+    "subjectId": "SUB003",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP102",
+    "chapterId": "CH021",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP103",
+    "chapterId": "CH021",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": true,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP104",
+    "chapterId": "CH021",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP105",
+    "chapterId": "CH021",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP106",
+    "chapterId": "CH021",
+    "subjectId": "SUB003",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP107",
+    "chapterId": "CH022",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP108",
+    "chapterId": "CH022",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP109",
+    "chapterId": "CH022",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP110",
+    "chapterId": "CH022",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP111",
+    "chapterId": "CH022",
+    "subjectId": "SUB003",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP112",
+    "chapterId": "CH023",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP113",
+    "chapterId": "CH023",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP114",
+    "chapterId": "CH023",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP115",
+    "chapterId": "CH023",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP116",
+    "chapterId": "CH023",
+    "subjectId": "SUB003",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP117",
+    "chapterId": "CH024",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP118",
+    "chapterId": "CH024",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP119",
+    "chapterId": "CH024",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP120",
+    "chapterId": "CH024",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP121",
+    "chapterId": "CH025",
+    "subjectId": "SUB003",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP122",
+    "chapterId": "CH025",
+    "subjectId": "SUB003",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP123",
+    "chapterId": "CH025",
+    "subjectId": "SUB003",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP124",
+    "chapterId": "CH025",
+    "subjectId": "SUB003",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP125",
+    "chapterId": "CH026",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP126",
+    "chapterId": "CH026",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP127",
+    "chapterId": "CH026",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP128",
+    "chapterId": "CH026",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": true,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP129",
+    "chapterId": "CH027",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP130",
+    "chapterId": "CH027",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP131",
+    "chapterId": "CH027",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP132",
+    "chapterId": "CH027",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP133",
+    "chapterId": "CH027",
+    "subjectId": "SUB004",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP134",
+    "chapterId": "CH028",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP135",
+    "chapterId": "CH028",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP136",
+    "chapterId": "CH028",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP137",
+    "chapterId": "CH028",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP138",
+    "chapterId": "CH029",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP139",
+    "chapterId": "CH029",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP140",
+    "chapterId": "CH029",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP141",
+    "chapterId": "CH029",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP142",
+    "chapterId": "CH029",
+    "subjectId": "SUB004",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  },
+  {
+    "id": "TOP143",
+    "chapterId": "CH030",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP144",
+    "chapterId": "CH030",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP145",
+    "chapterId": "CH030",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP146",
+    "chapterId": "CH030",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP147",
+    "chapterId": "CH031",
+    "subjectId": "SUB004",
+    "name": "Overview and Foundational Concepts",
+    "studyTime": "15 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A foundational walkthrough of this chapter's core ideas, introducing the key vocabulary and framework used throughout the rest of the material.",
+    "objectives": [
+      "Define the key terms introduced in this topic",
+      "Explain how this topic fits into the broader chapter",
+      "Identify the foundational principles covered here"
+    ]
+  },
+  {
+    "id": "TOP148",
+    "chapterId": "CH031",
+    "subjectId": "SUB004",
+    "name": "Core Structures and Mechanisms",
+    "studyTime": "20 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "A closer look at the essential structures and step-by-step mechanisms that drive this part of the chapter.",
+    "objectives": [
+      "Describe the main structures involved",
+      "Explain the underlying mechanism step by step",
+      "Distinguish this mechanism from related processes"
+    ]
+  },
+  {
+    "id": "TOP149",
+    "chapterId": "CH031",
+    "subjectId": "SUB004",
+    "name": "Functional Correlations",
+    "studyTime": "25 min",
+    "difficulty": "Hard",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Connects the structures covered so far to their functional role, showing how form supports function.",
+    "objectives": [
+      "Relate structure to function for this topic",
+      "Predict functional consequences of structural changes",
+      "Summarize the functional significance of key features"
+    ]
+  },
+  {
+    "id": "TOP150",
+    "chapterId": "CH031",
+    "subjectId": "SUB004",
+    "name": "Clinical and Practical Applications",
+    "studyTime": "30 min",
+    "difficulty": "Easy",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Applies the concepts from this chapter to practical and clinically relevant scenarios.",
+    "objectives": [
+      "Apply this topic to a realistic scenario",
+      "Recognize common practical implications",
+      "Connect theory to real-world relevance"
+    ]
+  },
+  {
+    "id": "TOP151",
+    "chapterId": "CH031",
+    "subjectId": "SUB004",
+    "name": "Common Variations and Exceptions",
+    "studyTime": "15 min",
+    "difficulty": "Medium",
+    "completedByStudent": {
+      "STU001": false,
+      "STU002": false,
+      "STU003": false
+    },
+    "description": "Surveys the typical variations, exceptions, and edge cases students should be aware of for this topic.",
+    "objectives": [
+      "Identify common variations on the standard pattern",
+      "Explain why these exceptions occur",
+      "Recognize when a variation is clinically or practically significant"
+    ]
+  }
+]

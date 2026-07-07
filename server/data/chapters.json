@@ -1,0 +1,777 @@
+[
+  {
+    "id": "CH001",
+    "subjectId": "SUB001",
+    "name": "Introduction to Anatomy",
+    "description": "Anatomical terminology, planes, and directional terms used throughout the course.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 30m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 4
+      },
+      "STU002": {
+        "completedTopics": 4
+      },
+      "STU003": {
+        "completedTopics": 1
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH002",
+    "subjectId": "SUB001",
+    "name": "Osteology Basics",
+    "description": "Classification of bones and general features of the skeletal system.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 00m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 5
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH003",
+    "subjectId": "SUB001",
+    "name": "Upper Limb",
+    "description": "Bones, joints, muscles, and neurovascular supply of the upper limb.",
+    "totalTopics": 6,
+    "estimatedDuration": "2h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 6
+      },
+      "STU002": {
+        "completedTopics": 6
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH004",
+    "subjectId": "SUB001",
+    "name": "Lower Limb",
+    "description": "Bones, joints, muscles, and neurovascular supply of the lower limb.",
+    "totalTopics": 6,
+    "estimatedDuration": "2h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 6
+      },
+      "STU002": {
+        "completedTopics": 2
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH005",
+    "subjectId": "SUB001",
+    "name": "Thorax",
+    "description": "Thoracic cage, mediastinum, and thoracic viscera.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH006",
+    "subjectId": "SUB001",
+    "name": "Abdomen",
+    "description": "Abdominal wall, peritoneum, and abdominal viscera.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH007",
+    "subjectId": "SUB001",
+    "name": "Head and Neck",
+    "description": "Skull, cranial nerves, and structures of the neck.",
+    "totalTopics": 6,
+    "estimatedDuration": "3h 00m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 6
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH008",
+    "subjectId": "SUB001",
+    "name": "Neuroanatomy Basics",
+    "description": "Gross organization of the central and peripheral nervous systems.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 30m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH009",
+    "subjectId": "SUB002",
+    "name": "Cell Physiology",
+    "description": "Membrane transport, resting membrane potential, and cell signaling basics.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 4
+      },
+      "STU002": {
+        "completedTopics": 4
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH010",
+    "subjectId": "SUB002",
+    "name": "Nerve and Muscle Physiology",
+    "description": "Action potentials, synaptic transmission, and muscle contraction mechanisms.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 5
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH011",
+    "subjectId": "SUB002",
+    "name": "Blood and Immunity",
+    "description": "Blood composition, hemostasis, and basic immune function.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 4
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH012",
+    "subjectId": "SUB002",
+    "name": "Cardiovascular System",
+    "description": "Cardiac cycle, cardiac output, and regulation of blood pressure.",
+    "totalTopics": 6,
+    "estimatedDuration": "2h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 6
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH013",
+    "subjectId": "SUB002",
+    "name": "Respiratory System",
+    "description": "Mechanics of breathing, gas exchange, and respiratory regulation.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH014",
+    "subjectId": "SUB002",
+    "name": "Renal Physiology",
+    "description": "Glomerular filtration, tubular function, and fluid balance.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH015",
+    "subjectId": "SUB002",
+    "name": "Gastrointestinal Physiology",
+    "description": "Digestion, absorption, and GI motility.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 5
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH016",
+    "subjectId": "SUB002",
+    "name": "Endocrine System",
+    "description": "Major endocrine glands and their hormonal regulation.",
+    "totalTopics": 6,
+    "estimatedDuration": "2h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH017",
+    "subjectId": "SUB002",
+    "name": "Reproductive Physiology",
+    "description": "Male and female reproductive hormonal cycles.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH018",
+    "subjectId": "SUB002",
+    "name": "Nervous System Physiology",
+    "description": "Reflexes, sensory pathways, and autonomic regulation.",
+    "totalTopics": 6,
+    "estimatedDuration": "2h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH019",
+    "subjectId": "SUB003",
+    "name": "Introduction to Biomolecules",
+    "description": "Structure and function of carbohydrates, lipids, proteins, and nucleic acids.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 4
+      },
+      "STU002": {
+        "completedTopics": 4
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH020",
+    "subjectId": "SUB003",
+    "name": "Enzymes and Coenzymes",
+    "description": "Enzyme kinetics, inhibition, and coenzyme function.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 3
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH021",
+    "subjectId": "SUB003",
+    "name": "Carbohydrate Metabolism",
+    "description": "Glycolysis, gluconeogenesis, and glycogen metabolism.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 2
+      },
+      "STU002": {
+        "completedTopics": 5
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH022",
+    "subjectId": "SUB003",
+    "name": "Lipid Metabolism",
+    "description": "Fatty acid oxidation, ketogenesis, and lipoprotein metabolism.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 5
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH023",
+    "subjectId": "SUB003",
+    "name": "Protein and Amino Acid Metabolism",
+    "description": "Amino acid catabolism and the urea cycle.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 5
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH024",
+    "subjectId": "SUB003",
+    "name": "Nucleic Acid Metabolism",
+    "description": "Purine and pyrimidine synthesis and degradation.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 4
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH025",
+    "subjectId": "SUB003",
+    "name": "Vitamins and Minerals",
+    "description": "Fat- and water-soluble vitamins and key trace minerals.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH026",
+    "subjectId": "SUB004",
+    "name": "Introduction to Microbiology",
+    "description": "Scope of microbiology and classification of microorganisms.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 4
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH027",
+    "subjectId": "SUB004",
+    "name": "Bacterial Structure and Classification",
+    "description": "Cell wall structure, staining techniques, and bacterial taxonomy.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH028",
+    "subjectId": "SUB004",
+    "name": "Bacterial Growth and Genetics",
+    "description": "Growth curves, sterilization, and bacterial genetic exchange.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH029",
+    "subjectId": "SUB004",
+    "name": "Virology Basics",
+    "description": "Viral structure, replication cycles, and classification.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH030",
+    "subjectId": "SUB004",
+    "name": "Mycology and Parasitology",
+    "description": "Medically important fungi and parasites.",
+    "totalTopics": 4,
+    "estimatedDuration": "1h 45m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  },
+  {
+    "id": "CH031",
+    "subjectId": "SUB004",
+    "name": "Immunology Fundamentals",
+    "description": "Innate and adaptive immunity, antigens, and antibodies.",
+    "totalTopics": 5,
+    "estimatedDuration": "2h 15m",
+    "progressByStudent": {
+      "STU001": {
+        "completedTopics": 0
+      },
+      "STU002": {
+        "completedTopics": 0
+      },
+      "STU003": {
+        "completedTopics": 0
+      },
+      "STU004": {
+        "completedTopics": 0
+      },
+      "STU005": {
+        "completedTopics": 0
+      }
+    }
+  }
+]

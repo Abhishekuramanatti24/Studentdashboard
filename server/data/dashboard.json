@@ -1,0 +1,96 @@
+[
+  {
+    "studentId": "STU001",
+    "continueLearning": {
+      "subjectId": "SUB001",
+      "subjectName": "Anatomy",
+      "chapterId": "CH008",
+      "chapterName": "Neuroanatomy Basics",
+      "topicId": "TOP038",
+      "topicName": "Overview and Foundational Concepts",
+      "progress": 0
+    },
+    "overallProgress": 48,
+    "quickStats": {
+      "completedTopics": 72,
+      "totalTopics": 151,
+      "completedChapters": 14,
+      "totalChapters": 31,
+      "completedSubjects": 0,
+      "totalSubjects": 4,
+      "studyStreakDays": 6
+    }
+  },
+  {
+    "studentId": "STU002",
+    "continueLearning": {
+      "subjectId": "SUB003",
+      "subjectName": "Biochemistry",
+      "chapterId": "CH020",
+      "chapterName": "Enzymes and Coenzymes",
+      "topicId": null,
+      "topicName": "Enzyme Kinetics",
+      "progress": 60
+    },
+    "overallProgress": 37,
+    "quickStats": {
+      "completedTopics": 56,
+      "totalTopics": 151,
+      "completedChapters": 11,
+      "totalChapters": 31,
+      "completedSubjects": 0,
+      "totalSubjects": 4,
+      "studyStreakDays": 2
+    }
+  },
+  {
+    "studentId": "STU003",
+    "continueLearning": {
+      "subjectId": "SUB001",
+      "subjectName": "Anatomy",
+      "chapterId": "CH001",
+      "chapterName": "Introduction to Anatomy",
+      "topicId": null,
+      "topicName": "Anatomical Terminology",
+      "progress": 25
+    },
+    "overallProgress": 5,
+    "quickStats": {
+      "completedTopics": 1,
+      "totalTopics": 151,
+      "completedChapters": 0,
+      "totalChapters": 31,
+      "completedSubjects": 0,
+      "totalSubjects": 4,
+      "studyStreakDays": 1
+    }
+  },
+  {
+    "studentId": "STU004",
+    "continueLearning": null,
+    "overallProgress": 0,
+    "quickStats": {
+      "completedTopics": 0,
+      "totalTopics": 151,
+      "completedChapters": 0,
+      "totalChapters": 31,
+      "completedSubjects": 0,
+      "totalSubjects": 4,
+      "studyStreakDays": 1
+    }
+  },
+  {
+    "studentId": "STU005",
+    "continueLearning": null,
+    "overallProgress": 0,
+    "quickStats": {
+      "completedTopics": 0,
+      "totalTopics": 151,
+      "completedChapters": 0,
+      "totalChapters": 31,
+      "completedSubjects": 0,
+      "totalSubjects": 4,
+      "studyStreakDays": 1
+    }
+  }
+]
